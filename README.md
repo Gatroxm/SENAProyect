@@ -9,13 +9,20 @@ Proyecto de tienda en línea moderna construida con **HTML, CSS y JavaScript van
 ```
 Proyecto Sena/
 ├── index.html              # Página principal
+├── index2.html             # Home alternativa / landing visual
 ├── products.html           # Página de productos
 ├── cart.html              # Página del carrito
 ├── contact.html           # Página de contacto
+├── history-cart.html       # Historial de compras
+├── login.html              # Acceso de usuario
+├── register.html           # Registro de usuario
+├── dashboard.html          # Panel administrativo
+├── profile.html            # Perfil de usuario
 ├── products.json          # Base de datos de productos
 ├── README.md              # Este archivo
 ├── css/
 │   └── styles.css         # Estilos globales y por página
+├── styles-panel.css       # Estilos del dashboard administrativo
 └── js/
     └── app.js             # Lógica del carrito (JavaScript vanilla)
 ```
@@ -52,6 +59,13 @@ Abre la URL que te muestre en la terminal.
 ### Opción 4: Abrir directamente (Limitado)
 
 Simplemente haz doble clic en `index.html`, pero ten en cuenta que `fetch()` de `products.json` no funcionará por restricciones CORS. Para la documentación se puede usar cualquier opción.
+
+### Vistas especiales
+
+- `index2.html` funciona como una landing alternativa con diseño visual más grande.
+- `dashboard.html` usa `styles-panel.css` y muestra el panel administrativo.
+- `login.html` y `register.html` usan estilos externos desde `css/styles.css`.
+- `history-cart.html` es una vista de historial de compras con su propio bloque de estilos centralizado.
 
 ---
 
@@ -138,6 +152,9 @@ console.log(window.CART);  // { "1": 2, "2": 1 }
   - Estilos globales (reset, body, header, footer)
   - Estilos específicos por página usando scopes (`.products-page`, `.contact-page`, `.cart-page`)
   - Media queries para responsive (768px, 900px)
+- **`styles-panel.css`**:
+  - Estilos del panel administrativo (`dashboard.html`)
+  - Layout de sidebar, tarjetas, tabla y panel lateral
 
 ### Paleta de Colores
 
@@ -216,6 +233,30 @@ Todos los elementos se adaptan automáticamente.
 - Información de contacto
 - **Simula automáticamente 2 productos en el carrito**
 
+### `history-cart.html` - Historial de compras
+- Vista tipo panel con estadísticas y tabla de pedidos
+- Barra lateral de navegación
+- Panel de tecnologías y actividad reciente
+
+### `login.html` - Inicio de sesión
+- Formulario para acceso de usuario
+- Fondo con efectos visuales
+- Acceso a recuperación de contraseña y redes sociales
+
+### `register.html` - Registro
+- Formulario de creación de cuenta
+- Campos de datos personales y contraseña
+- Opciones sociales para registro rápido
+
+### `dashboard.html` - Panel administrativo
+- Sidebar lateral con navegación
+- Tarjetas de métricas
+- Tabla de proyectos, panel de tecnologías y actividad reciente
+
+### `profile.html` - Perfil de usuario
+- Página reservada para información personal del usuario
+- Excluida de los estilos del navbar común
+
 ---
 
 ## 🚢 Deployment
@@ -235,6 +276,7 @@ Para subir el proyecto a producción:
 - El carrito se guarda automáticamente cada vez que cambia
 - Usa `console.log(window.CART)` para ver el estado del carrito
 - Todos los precios se formatean con miles (`.`) automáticamente
+- `css/styles.css` concentra las páginas públicas y `styles-panel.css` concentra el dashboard
 
 ---
 
@@ -249,6 +291,9 @@ Para subir el proyecto a producción:
 - [ ] Ve a `contact.html` (debe agregar automáticamente 2 productos)
 - [ ] Regresa a `cart.html` (debe mostrar 5 productos en total)
 - [ ] Abre DevTools (F12) → Application → LocalStorage y verifica la clave `cart`
+- [ ] Abre `login.html` y `register.html` para validar los estilos externos
+- [ ] Abre `dashboard.html` para validar el panel administrativo
+- [ ] Abre `history-cart.html` para validar el historial de compras
 
 ---
 
