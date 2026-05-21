@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras | GatroxM.dev</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="cart-page">
+
+    <header class="header">
+
+        <div class="logo">
+            Gatrox<span>M.dev</span>
+        </div>
+
+        <nav class="nav">
+            <a href="./index.html">Inicio</a>
+            <a href="./products.html">Productos</a>
+            <a href="./cart.html">Carrito</a>
+            <a href="./contact.html">Contacto</a>
+        </nav>
+
+    </header>
+
+    <section class="cart-container">
+
+        <!-- PRODUCTOS -->
+
+        <div class="cart-items">
+
+            <h1 class="cart-title">
+                Carrito de Compras
+            </h1>
+
+            <div id="cart-items"></div>
+
+        </div>
+
+        <!-- RESUMEN -->
+
+        <div class="summary" id="summary">
+
+            <h2>Resumen</h2>
+
+            <div class="summary-item">
+                <span>Subtotal</span>
+                <span id="summary-subtotal">$0</span>
+            </div>
+
+            <div class="summary-item">
+                <span>Envío</span>
+                <span id="summary-shipping">$20.000</span>
+            </div>
+
+            <div class="summary-item">
+                <span>Descuento</span>
+                <span id="summary-discount">-$0</span>
+            </div>
+
+            <div class="total">
+                <span>Total</span>
+                <span id="summary-total">$0</span>
+            </div>
+
+            <button class="checkout-btn" id="checkout-btn">
+                Finalizar compra
+            </button>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        © 2026 GatroxM.dev · Todos los derechos reservados
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
