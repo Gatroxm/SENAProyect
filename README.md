@@ -10,6 +10,7 @@ Proyecto de tienda en línea moderna construida con **HTML, CSS y JavaScript van
 Proyecto Sena/
 ├── index.html              # Página principal
 ├── products.html           # Página de productos
+├── products-detail.html           # Página de detalle de productos
 ├── cart.html              # Página del carrito
 ├── contact.html           # Página de contacto
 ├── history-cart.html       # Historial de compras
